@@ -1,111 +1,122 @@
 # Umar Farooq | AI-Powered Developer & IT Solutions Specialist
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Umar%20Farooq&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Vibe%20Coder%20%7C%20AI-Assisted%20Developer%20%7C%20IT%20Solutions&descAlignY=55&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=200&section=header&text=Umar%20Farooq&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=AI-Powered%20Developer%20%7C%20Vibe%20Coder%20%7C%20IT%20Solutions&descAlignY=55&descSize=15" width="100%" />
 </p>
 
 <p align="center">
-  <a href="https://www.umarfarooq.it">
-    <img src="https://img.shields.io/badge/Portfolio-umarfarooq.it-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <a href="https://github.com/umarfarooq1102">
-    <img src="https://img.shields.io/badge/GitHub-umarfarooq1102-181717?style=for-the-badge&logo=github" />
-  </a>
+  <a href="https://www.umarfarooq.it"><img src="https://img.shields.io/badge/Portfolio-Visit%20Website-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white"/></a>
+  <a href="https://github.com/umarfarooq1102"><img src="https://img.shields.io/badge/GitHub-umarfarooq1102-181717?style=for-the-badge&logo=github"/></a>
 </p>
 
 ## About Me
 
-I'm Umar Farooq, a Computer Engineer, Vibe Coder, and technology enthusiast passionate about building digital solutions using AI-powered coding agents.
+I'm Umar Farooq, a Computer Engineer, AI-Powered Developer, and Vibe Coder focused on building complete digital solutions using AI-powered coding agents and modern development technologies.
 
-I specialize in turning ideas into functional websites, web applications, and complete technical solutions by leveraging AI coding assistants, agent-based workflows, and modern development tools.
+I specialize in turning ideas into production-ready websites and web applications by combining technical knowledge, AI-assisted development, detailed agent instructions, and hands-on implementation.
 
-I work across different programming languages and technology stacks, using AI agents to accelerate development, solve complex problems, and bring projects to life.
+I work with multiple programming languages and technology stacks, leveraging AI development tools to accelerate coding, solve complex problems, and deliver functional applications.
 
-My work goes beyond coding — I also handle hosting, server configuration, IIS implementation, database installation, deployment, and infrastructure setup.
+My expertise extends beyond development into application testing, server infrastructure, hosting, database administration, and system integrations.
 
-### What I Do
+## AI Development Tools
 
-- Build modern websites and web applications using AI coding agents.
-- Develop custom software solutions through agent-assisted workflows.
-- Work across multiple programming languages and technology stacks.
-- Configure and manage Windows Server environments.
-- Implement and configure Microsoft IIS web servers.
-- Set up website hosting, domains, and deployment environments.
-- Install, configure, and manage databases.
-- Handle application deployment, troubleshooting, and server maintenance.
-- Transform concepts and requirements into working digital products.
+- Kiro
+- Claude Code
+- Windsurf
+- AI Coding Agents
+- Agent Instructions & Prompt Engineering
+- AI-Assisted Debugging and Development
 
-## My Technical Focus
+## What I Do
 
-| Area | Expertise |
+### Web & Software Development
+- Custom website development
+- Full-stack web application development
+- Business and management applications
+- Database-driven applications
+- AI-assisted multi-language development
+
+### Server & Infrastructure
+- Microsoft IIS implementation and configuration
+- Windows Server administration
+- Web hosting and application deployment
+- SMTP server installation and configuration
+- Database installation and setup
+- Server troubleshooting and maintenance
+
+### Integrations & Automation
+- Direct WhatsApp Business Platform / Cloud API integration
+- SMTP email server integration
+- Application email notifications
+- API integration and automation
+- Custom communication workflows
+
+### Application Testing & Quality Assurance
+- Manual application testing
+- Automated application testing
+- Functional testing
+- UI and workflow testing
+- Bug identification and debugging
+- Application validation before deployment
+
+## Technical Skills
+
+| Category | Technologies & Expertise |
 |---|---|
-| AI Development | Vibe Coding, AI Coding Agents, Agent Instructions |
-| Web Development | Websites, Web Applications, Responsive Interfaces |
-| Programming | Multi-language, AI-assisted development |
-| Hosting & Deployment | Website Hosting, Deployment, Server Configuration |
+| AI Development | Kiro, Claude Code, Windsurf |
+| Programming | Visual Basic, HTML, CSS, JavaScript, Python, PHP, C#, SQL |
+| Web Development | Frontend, Backend, Full-Stack Applications |
 | Web Servers | Microsoft IIS, Windows Server |
-| Databases | Database Installation, Configuration, Setup |
-| Infrastructure | Server Implementation, Application Deployment |
-| Problem Solving | AI-assisted debugging and technical implementation |
+| Databases | Installation, Configuration, Management |
+| Email Systems | SMTP Server Configuration, Email Integration |
+| Messaging | WhatsApp Business Platform / Cloud API |
+| Testing | Manual Testing, Automated Testing |
+| Deployment | Hosting, Server Setup, Production Deployment |
 
-## Technologies & Tools
+## My Development Philosophy
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,python,php,java,cs,cpp,react,nodejs,bootstrap,tailwind,mysql,mssql,postgres,git,github,vscode,visualstudio,windows,docker&perline=7" />
-</p>
+I believe modern software development is about more than writing code.
 
-## AI-Powered Development
+It's about understanding requirements, designing solutions, guiding AI agents effectively, validating generated code, testing applications, configuring infrastructure, and delivering working products.
 
-I believe AI is transforming how software is built.
+**My workflow:**
 
-My approach combines human problem-solving, clear instructions, AI coding agents, and technical implementation to develop solutions efficiently.
-
-**My development workflow:**
-
-1. Understand the requirements and project objectives.
-2. Design the solution and define the architecture.
-3. Guide AI coding agents with detailed instructions.
-4. Generate, review, test, and refine the code.
-5. Configure databases, servers, and hosting.
-6. Deploy and maintain the finished application.
-
-## What I'm Building
-
-I'm interested in building:
-
-- Business websites and corporate portals
-- Custom web applications
-- Database-driven management systems
-- Automation solutions
-- AI-powered applications
-- Server-hosted enterprise applications
+1. Understand the requirements.
+2. Plan the application architecture.
+3. Guide AI coding agents with structured instructions.
+4. Build and refine the application.
+5. Configure databases and integrations.
+6. Perform manual and automated testing.
+7. Configure hosting and production servers.
+8. Deploy, monitor, and maintain the solution.
 
 ## GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=umarfarooq1102&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarfarooq1102&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api?username=umarfarooq1102&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=umarfarooq1102&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=umarfarooq1102&theme=tokyonight&hide_border=true" />
+  <img src="https://streak-stats.demolab.com?user=umarfarooq1102&theme=tokyonight&hide_border=true"/>
 </p>
 
 ## Let's Connect
 
 <p align="center">
   <a href="https://www.umarfarooq.it">
-    <img src="https://img.shields.io/badge/Website-Visit%20My%20Portfolio-0078D4?style=for-the-badge&logo=googlechrome&logoColor=white" />
+    <img src="https://img.shields.io/badge/Personal%20Portfolio-umarfarooq.it-blue?style=for-the-badge&logo=googlechrome"/>
   </a>
   <a href="https://github.com/umarfarooq1102">
-    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-Follow%20Me-black?style=for-the-badge&logo=github"/>
   </a>
 </p>
 
 <p align="center">
-  <i>"Turning ideas into reality with AI, code, and technology."</i>
+  <i>Turning ideas into working solutions through AI, engineering, and technology.</i>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,100:243B55&height=100&section=footer" width="100%"/>
 </p>
